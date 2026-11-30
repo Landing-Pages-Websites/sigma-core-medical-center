@@ -5,9 +5,9 @@ import { JsonLd } from "@/components/shared/json-ld";
 import { serviceJsonLd } from "@/content/seo";
 
 export const metadata: Metadata = {
-  title: "Richmond Neuropathy Treatment",
+  title: "Peripheral Neuropathy Treatment in Richmond, VA",
   description:
-    "Explore neuropathy evaluation and treatment in Richmond, VA. Consultation-led care focused on movement, daily function, and individualized next steps.",
+    "Explore peripheral neuropathy treatment in Richmond, VA through a clinician-led evaluation of numbness, tingling, burning, balance, and daily-function goals.",
 };
 
 export default function NeuropathyPage(): React.ReactElement {
