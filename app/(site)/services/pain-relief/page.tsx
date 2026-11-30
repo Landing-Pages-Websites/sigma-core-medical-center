@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/shared/json-ld";
 import { serviceJsonLd } from "@/content/seo";
 
 const PAIN_RELIEF_DESCRIPTION = "Explore Richmond-area pain relief information for knee, low-back, neck, and joint concerns at Sigma Core Medical Center.";
+const PAIN_RELIEF_META_DESCRIPTION = "Explore hip and joint pain relief in Richmond, VA with a consultation-led plan for movement, daily function, and informed next steps at Sigma Core.";
 
 const PAIN_RELIEF_FAQ_JSON_LD: Record<string, unknown> = {
   "@context": "https://schema.org",
@@ -22,8 +23,8 @@ const PAIN_RELIEF_FAQ_JSON_LD: Record<string, unknown> = {
 };
 
 export const metadata: Metadata = {
-  title: "Pain Relief in Richmond, VA",
-  description: PAIN_RELIEF_DESCRIPTION,
+  title: { absolute: "Hip & Joint Pain Relief in Richmond, VA | Sigma Core" },
+  description: PAIN_RELIEF_META_DESCRIPTION,
 };
 
 export default function PainReliefRoute(): React.ReactElement {
