@@ -74,6 +74,57 @@ export function serviceJsonLd({ slug, name, serviceType, description }: ServiceJ
   };
 }
 
+export function neuropathyFaqJsonLd(): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${SITE_URL}/services/neuropathy#faq`,
+    url: `${SITE_URL}/services/neuropathy`,
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What makes your Advanced Neuropathy Protocol different?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Our Advanced Neuropathy Protocol brings together multiple therapeutic approaches rather than relying on one treatment alone. We emphasize individualized care, modern technologies, and attention to your symptoms, health history, and clinical findings. During your consultation, we'll explain how our approach works and whether additional evaluation may be appropriate.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What if medications or previous treatments haven't helped me?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Many people explore additional care options when their current approach hasn't provided the improvement they hoped for. Previous treatment doesn't automatically rule out other options. The first step is understanding your medical history, what you've already tried, and whether our services may be appropriate.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can neuropathy symptoms actually improve?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "That depends on the underlying cause, severity, duration, and other health factors. Some causes of neuropathy are treatable, and certain symptoms may improve with appropriate care. Other conditions require ongoing management. Our goal is to help you understand the available options without making promises about individual outcomes.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What types of neuropathy do you work with?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Peripheral neuropathy can develop for many different reasons, including diabetes, nutritional deficiencies, medication effects, and other medical conditions. Different causes may require different approaches. We begin by learning about your history and determining whether our clinical services may be appropriate for your situation.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "What happens during my free consultation?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "We'll begin by discussing your symptoms, concerns, previous treatments, and what you're hoping to improve. You'll have an opportunity to learn about Sigma Core's approach and ask questions about the next steps. Any additional examination or diagnostic services will be explained separately when applicable.",
+        },
+      },
+    ],
+  };
+}
+
 export function prpInjectionJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
