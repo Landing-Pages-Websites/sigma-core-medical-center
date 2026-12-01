@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { NeuropathyPage as NeuropathyPageView } from "@/components/pages/neuropathy/neuropathy-page";
 import { NEUROPATHY_PAGE } from "@/content/pages";
 import { JsonLd } from "@/components/shared/json-ld";
-import { serviceJsonLd } from "@/content/seo";
+import { neuropathyFaqJsonLd, serviceJsonLd } from "@/content/seo";
 
 export const metadata: Metadata = {
   title: "Peripheral Neuropathy Treatment in Richmond, VA",
@@ -21,6 +21,7 @@ export default function NeuropathyPage(): React.ReactElement {
           description: NEUROPATHY_PAGE.intro,
         })}
       />
+      <JsonLd data={neuropathyFaqJsonLd()} />
       <NeuropathyPageView />
     </>
   );
