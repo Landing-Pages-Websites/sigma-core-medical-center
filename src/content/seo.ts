@@ -125,57 +125,6 @@ export function neuropathyFaqJsonLd(): Record<string, unknown> {
   };
 }
 
-export function spinalDecompressionFaqJsonLd(): Record<string, unknown> {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "@id": `${SITE_URL}/services/pain-relief/spinal-decompression#faq`,
-    url: `${SITE_URL}/services/pain-relief/spinal-decompression`,
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Is spinal decompression the same as back exercises?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. This service page concerns a supervised therapy conversation. It is distinct from educational articles about home exercises, and online content cannot tell you which exercises or treatment approach is appropriate for you.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can spinal decompression help my back or neck concern?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "It may be considered for some people, but suitability and outcomes vary. A clinician needs to review your individual history and concerns before discussing whether it may fit.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Does this page diagnose a disc problem?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. This page provides general information only. Diagnosis and decisions about evaluation or care require an appropriate clinical assessment.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Should I start exercises from an article before an evaluation?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Do not use general educational content as a personalized treatment plan. Bring questions about activity or exercise to a qualified healthcare professional, particularly if symptoms are new, worsening, or accompanied by weakness or other concerning changes.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How do I learn whether this may be appropriate for me?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Schedule a consultation to discuss your goals, health history, and questions. The conversation can help clarify whether further evaluation or another next step is appropriate.",
-        },
-      },
-    ],
-  };
-}
-
 export function prpInjectionJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",

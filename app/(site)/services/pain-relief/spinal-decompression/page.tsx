@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ServiceDetailPage } from "@/components/pages/service-detail-page";
 import { SPINAL_DECOMPRESSION_PAGE } from "@/content/pages";
 import { JsonLd } from "@/components/shared/json-ld";
-import { serviceJsonLd, spinalDecompressionFaqJsonLd } from "@/content/seo";
+import { serviceJsonLd } from "@/content/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Spinal Decompression Therapy in Richmond, VA | Sigma Core" },
@@ -21,7 +21,6 @@ export default function SpinalDecompressionPage(): React.ReactElement {
           description: SPINAL_DECOMPRESSION_PAGE.intro,
         })}
       />
-      <JsonLd data={spinalDecompressionFaqJsonLd()} />
       <ServiceDetailPage data={SPINAL_DECOMPRESSION_PAGE} />
     </>
   );
