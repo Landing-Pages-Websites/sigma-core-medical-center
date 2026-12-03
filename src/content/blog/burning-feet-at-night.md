@@ -2,10 +2,10 @@
 id: "item_6jm1kp6b8n6wqfp4rhfx9n3knw"
 date: "2026-11-25"
 slug: "burning-feet-at-night"
-image: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/b380819e-88b6-48bd-8f1e-bfe6a580d72a/burning-feet-at-night-what-to-discuss-829822.webp"
-title: "Burning Feet at Night: What to Discuss"
-imageAlt: "Podiatrist examines a patient's foot for burning feet at night."
-metaTitle: "Burning Feet at Night: What to Discuss"
+image: "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/b380819e-88b6-48bd-8f1e-bfe6a580d72a/burning-feet-consultation-v3-260084.webp"
+title: "Burning Feet at Night: Symptoms, Evaluation and Next Steps"
+imageAlt: "Clinician listens to an older adult discussing symptoms during a medical consultation."
+metaTitle: "Burning Feet at Night: Symptoms, Evaluation and Next Steps"
 description: "Burning feet at night can have several causes. Learn what to track, what an evaluation may consider, and how to prepare for a useful neuropathy discussion."
 ---
 
